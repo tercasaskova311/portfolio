@@ -12,7 +12,7 @@ classes: wide
 
 **Open data only, no ground truth, single tree detection**
 
-This is the tree detection pipeline I built at the FBK Digital Commons Lab for project Talea. It finds individual tree crowns in orthophotos (plain RGB aerial images) from several Italian cities, without a single labelled tree needed for finetuning.
+This is the tree detection pipeline I built at the FBK Digital Commons Lab for project Talea. It finds individual tree crowns in orthophotos (plain RGB aerial images) from 11 Italian cities, without a single labelled tree needed for finetuning. The detected trees then fed my MSc thesis on [the 3-30-300 rule]({{ '/portfolio/3-30-300/' | relative_url }}), where they decide whether each address can see three trees.
 
 | | |
 |---|---|
