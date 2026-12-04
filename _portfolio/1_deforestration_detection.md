@@ -46,7 +46,7 @@ To keep only real, coherent disturbances, alerts then go through four filters:
 - **Abruptness:** the first alert has to come before about mid-August, as a proxy for logging.
 
 <figure>
-  <img src="{{ '/images/portfolio/sumava/harmonic-alerts-2024.jpg' | relative_url }}" alt="Satellite map of Šumava National Park with the four management zones coloured yellow, pink, blue and orange, and many small green dots marking detected disturbance patches spread across the park" style="width:100%; border-radius:8px;">
+  <img src="{{ 'images/alert_24_harmonic_reg.png' | relative_url }}" alt="Satellite map of Šumava National Park with the four management zones coloured yellow, pink, blue and orange, and many small green dots marking detected disturbance patches spread across the park" style="width:100%; border-radius:8px;">
   <figcaption>Harmonic regression alerts for the 2024 growing season (green). Park zones: yellow = A, pink = B, blue = C, orange = D.</figcaption>
 </figure>
 
@@ -55,7 +55,7 @@ From 644 archive images and 104 scored images in 2024, the model found **2,285 h
 ### Where it breaks
 
 <figure>
-  <img src="{{ '/images/portfolio/sumava/harmonic-false-positives.jpg' | relative_url }}" alt="Sentinel-2 false-colour image of forest next to a village, with red outlines around flagged patches. Some outlines cover bright bare clearings, others cover purple-toned patches of standing dead trees" style="width:100%; border-radius:8px;">
+  <img src="{{ 'images/limitation_reg_model.png' | relative_url }}" alt="Sentinel-2 false-colour image of forest next to a village, with red outlines around flagged patches. Some outlines cover bright bare clearings, others cover purple-toned patches of standing dead trees" style="width:100%; border-radius:8px;">
   <figcaption>False positives: purple-toned patches are standing dead trees killed by bark beetle, flagged because their NBR is low too.</figcaption>
 </figure>
 
